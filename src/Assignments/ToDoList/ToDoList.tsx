@@ -1,5 +1,4 @@
 import { useRef, useState } from "react"
-import Task from "./Task";
 
 export default function ToDoList(){
     const [tasks, setTasks] = useState<{id: number,name: string, status: string}[]>([]);
@@ -15,7 +14,7 @@ export default function ToDoList(){
     }
     function HandleFinished(event,id){
         const NewTasks = [...tasks];
-        NewTasks.forEach((task, index) => {
+        NewTasks.forEach((task) => {
             if(task.id == id){
                 task.status = event.target.checked ? 'finished' : 'unfinished';
             }
@@ -57,6 +56,7 @@ export default function ToDoList(){
 
                     <input name="check" type="checkbox" checked={e.status == 'finished'}  onChange={(event) => HandleFinished(event, e.id)}/>
                     <label htmlFor="check">Finished?</label>
+
                     <div>
                         <h1 onClick={() => DeleteTask(e.id)}>&times;</h1>
                         <h2 onClick={() => handleEdit(e)}>Edit</h2>

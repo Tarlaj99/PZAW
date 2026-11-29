@@ -272,3 +272,27 @@ nav > div:nth-child(2) > h1{
 .finished {
   background-color: rgb(157, 255, 157);
 }
+.character_form {
+  font-size: 1.5em;
+  background-color: rgb(100, 100, 100);
+  padding: 20px;
+  color: black;
+  font-weight: 500;
+  text-align: left;
+}
+.character_form > label{
+  padding-top: 20px;
+}
+.character_form > input{
+  font-size: 1em;
+  color: black;
+  background-color: darkgray;
+  border: 1px solid black;
+}
+.character_form > input:focus{
+  background-color: rgb(202, 202, 202);
+}
+.character_form > textarea{
+  padding-top: 0;
+  background-color: rgb(142, 142, 142);
+}
