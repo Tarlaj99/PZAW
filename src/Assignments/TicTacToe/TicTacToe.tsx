@@ -105,9 +105,9 @@ export default function TicTacToe(){
             setCanPlay(false);
         }
     }
-    
     return (
     <>
+        
         <div className="TicTacToe appear">
         {
             Fields.map((element, index) => (
@@ -119,6 +119,7 @@ export default function TicTacToe(){
             ))
         }
         </div>
+        <h1>{Fields.includes('') ? '' : 'Tie'}</h1>
         <Button winning_fields={winning_fields} func={reset} />
     </>
     )

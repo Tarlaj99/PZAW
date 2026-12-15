@@ -44,7 +44,7 @@ export default function CharacterForm(){
                 name: 'Imie powinno zawierać od 3 do 20 znaków.'
             })
         }
-        
+
         else {
             const er = { ...Errors };
             delete er.name;
@@ -55,7 +55,7 @@ export default function CharacterForm(){
     function checkLevel(e){
         let level: string = e.target.value;
         console.log(`Level: ${typeof level}`)
-        if(level.){
+        if(level){
             setErrors({
                 ...Errors, 
                 level: 'Poziom musi być liczbą całkowitą'
